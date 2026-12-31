@@ -30,9 +30,9 @@ def after_request(response):
     response.headers["Pragma"] = "no-cache"
     return response
 
-@app.route("/27E1F429225")
+@app.route("/9E845123")
 def show():
-    return render_template("27E1F429225.html")
+    return render_template("9E845123.html")
 @app.route("/DEC4O0994")
 def four():
     return render_template("DEC4O0994.html")
