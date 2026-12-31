@@ -33,9 +33,9 @@ def after_request(response):
 @app.route("/9E845123")
 def show():
     return render_template("9E845123.html")
-@app.route("/DEC4O0994")
+@app.route("/B19DP017729")
 def four():
-    return render_template("DEC4O0994.html")
+    return render_template("B19DP017729.html")
 @app.route("/H4JE008561")
 def ricaldo():
     return render_template("H4JE008561.html")
